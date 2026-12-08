@@ -12,7 +12,7 @@ def hash_pw(p):
     return hashlib.sha256(p.encode()).hexdigest()
 
 
-# ---------- sample student data (random, for demo) ----------
+# ---------- sample student data (random) ----------
 df = pd.DataFrame({
     "roll_no": [f"S{i:03d}" for i in range(1, n + 1)],
     "name": [f"Student {i}" for i in range(1, n + 1)],
